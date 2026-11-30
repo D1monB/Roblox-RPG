@@ -21,7 +21,7 @@
 	},
 	"devDependencies": {
 		"@rbxts/compiler-types": "3.0.0-types.0",
-		"@rbxts/lunit": "4.0.2",
+		"@rbxts/lunit": "4.4.0",
 		"@rbxts/types": "1.0.963",
 		"eslint": "10.15.0",
 		"eslint-config-prettier": "10.1.8",
